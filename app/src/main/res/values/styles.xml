@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">40C3 Schedule</string>
+    <string name="no_handler">No app can open this item.</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#001300</item>
+        <item name="android:colorAccent">#ffbc40</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
